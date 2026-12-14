@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)
 
@@ -13,15 +13,7 @@
 
 工作流标识 `Text Prompt Combo (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["Text Prompt Combo (JPS)"]
-    A["pos · STRING<br/>neg · STRING"] -->|必填| N
-    N -->|输出| Z["pos · STRING<br/>neg · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Prompt Combo (JPS) · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -36,15 +28,7 @@ flowchart LR
 
 工作流标识 `Time Seed (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["Time Seed (JPS)"]
-    A["fixed_seed · INT"] -->|必填| N
-    N -->|输出| Z["seed · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Time Seed (JPS) · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

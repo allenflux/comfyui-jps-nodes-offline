@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Multiply Float Float (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Multiply Float Float (JPS)"]
-    A["float_a · FLOAT<br/>float_b · FLOAT"] -->|必填| N
-    N -->|输出| Z["int_multiply · INT<br/>float_multiply · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multiply Float Float (JPS) · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `Multiply Int Float (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Multiply Int Float (JPS)"]
-    A["int_a · INT<br/>float_b · FLOAT"] -->|必填| N
-    N -->|输出| Z["int_multiply · INT<br/>float_multiply · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multiply Int Float (JPS) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `Multiply Int Int (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Multiply Int Int (JPS)"]
-    A["int_a · INT<br/>int_b · INT"] -->|必填| N
-    N -->|输出| Z["int_multiply · INT<br/>float_multiply · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multiply Int Int (JPS) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `Resolution Multiply (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Resolution Multiply (JPS)"]
-    A["width · INT<br/>height · INT<br/>factor · INT"] -->|必填| N
-    N -->|输出| Z["width_resized · INT<br/>height_resized · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Resolution Multiply (JPS) · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `SDXL Recommended Resolution Calc (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["SDXL Recommended Resolution Calc (JPS)"]
-    A["target_width · INT<br/>target_height · INT"] -->|必填| N
-    N -->|输出| Z["SDXL_width · INT<br/>SDXL_height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Recommended Resolution Calc (JPS) · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,15 +97,7 @@ flowchart LR
 
 工作流标识 `Substract Int Int (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Substract Int Int (JPS)"]
-    A["int_a · INT<br/>int_b · INT"] -->|必填| N
-    N -->|输出| Z["int_substract · INT<br/>float_substract · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Substract Int Int (JPS) · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +112,7 @@ flowchart LR
 
 工作流标识 `Crop Image Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["Crop Image Pipe (JPS)"]
-    A["cropimage_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["source_crop_pos · COMBO<br/>source_crop_offset · INT<br/>support_crop_pos · COMBO<br/>support_crop_offset · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Crop Image Pipe (JPS) · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +129,7 @@ flowchart LR
 
 工作流标识 `CtrlNet CannyEdge Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["CtrlNet CannyEdge Pipe (JPS)"]
-    A["cannyedge_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["cannyedge_source · INT<br/>cannyedge_strength · FLOAT<br/>cannyedge_start · FLOAT<br/>cannyedge_end · FLOAT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet CannyEdge Pipe (JPS) · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +147,7 @@ flowchart LR
 
 工作流标识 `CtrlNet MiDaS Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["CtrlNet MiDaS Pipe (JPS)"]
-    A["midas_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["midas_source · INT<br/>midas_strength · FLOAT<br/>midas_start · FLOAT<br/>midas_end · FLOAT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet MiDaS Pipe (JPS) · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +165,7 @@ flowchart LR
 
 工作流标识 `CtrlNet OpenPose Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["CtrlNet OpenPose Pipe (JPS)"]
-    A["openpose_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["openpose_source · INT<br/>openpose_strength · FLOAT<br/>openpose_start · FLOAT<br/>openpose_end · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet OpenPose Pipe (JPS) · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

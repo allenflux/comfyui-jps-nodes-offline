@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `SDXL Basic Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["SDXL Basic Settings (JPS)"]
-    A["resolution · COMBO<br/>sampler_name · COMBO<br/>scheduler · COMBO<br/>steps_total · INT<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["sdxl_basic_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Basic Settings (JPS) · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,15 +45,7 @@ flowchart LR
 
 工作流标识 `SDXL Resolutions (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["SDXL Resolutions (JPS)"]
-    A["resolution · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Resolutions (JPS) · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `SDXL Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["SDXL Settings (JPS)"]
-    A["resolution · COMBO<br/>res_factor · INT<br/>sampler_name · COMBO<br/>scheduler · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["sdxl_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Settings (JPS) · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +80,7 @@ flowchart LR
 
 工作流标识 `SDXL Prompt Styler (JPS)`　·　菜单 `JPS Nodes/Style`
 
-```mermaid
-flowchart LR
-    N["SDXL Prompt Styler (JPS)"]
-    A["text_positive_g · STRING<br/>text_positive_l · STRING<br/>text_negative · STRING<br/>artist · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["text_positive_g · STRING<br/>text_positive_l · STRING<br/>text_positive · STRING<br/>text_negative · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Prompt Styler (JPS) · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,17 +104,7 @@ flowchart LR
 
 工作流标识 `Conditioning Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Conditioning Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["con_1 · CONDITIONING<br/>con_2 · CONDITIONING<br/>con_3 · CONDITIONING<br/>con_4 · CONDITIONING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["con_out · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning Switch (JPS) · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,17 +122,7 @@ flowchart LR
 
 工作流标识 `ControlNet Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["ControlNet Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["ctrlnet_1 · CONTROL_NET<br/>ctrlnet_2 · CONTROL_NET<br/>ctrlnet_3 · CONTROL_NET<br/>ctrlnet_4 · CONTROL_NET<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["ctrlnet_out · CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ControlNet Switch (JPS) · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +140,7 @@ flowchart LR
 
 工作流标识 `Disable Enable Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Disable Enable Switch (JPS)"]
-    A["select · INT<br/>compare · INT<br/>match · COMBO"] -->|必填| N
-    N -->|输出| Z["disable_enable · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Disable Enable Switch (JPS) · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -215,15 +155,7 @@ flowchart LR
 
 工作流标识 `Enable Disable Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Enable Disable Switch (JPS)"]
-    A["select · INT<br/>compare · INT<br/>match · COMBO"] -->|必填| N
-    N -->|输出| Z["enable_disable · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Enable Disable Switch (JPS) · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,17 +170,7 @@ flowchart LR
 
 工作流标识 `Image Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Image Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["img_1 · IMAGE<br/>img_2 · IMAGE<br/>img_3 · IMAGE<br/>img_4 · IMAGE<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["img_out · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Switch (JPS) · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -266,17 +188,7 @@ flowchart LR
 
 工作流标识 `Integer Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Integer Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["int_1 · INT<br/>int_2 · INT<br/>int_3 · INT<br/>int_4 · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["int_out · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Switch (JPS) · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

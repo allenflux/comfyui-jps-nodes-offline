@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Revision Settings Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["Revision Settings Pipe (JPS)"]
-    A["revision_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["crop_res · INT<br/>crop_intpol · COMBO<br/>rev1_crop · COMBO<br/>rev1_offset · INT<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Revision Settings Pipe (JPS) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,15 +43,7 @@ flowchart LR
 
 工作流标识 `SDXL Basic Settings Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["SDXL Basic Settings Pipe (JPS)"]
-    A["sdxl_basic_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["image_res · INT<br/>width · INT<br/>height · INT<br/>sampler_name · COMBO<br/>另有 10 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Basic Settings Pipe (JPS) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -85,15 +69,7 @@ flowchart LR
 
 工作流标识 `SDXL Fundamentals MultiPipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["SDXL Fundamentals MultiPipe (JPS)"]
-    B["vae · VAE<br/>model_base · MODEL<br/>model_refiner · MODEL<br/>clip_base · CLIP<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["vae · VAE<br/>model_base · MODEL<br/>model_refiner · MODEL<br/>clip_base · CLIP<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Fundamentals MultiPipe (JPS) · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -124,15 +100,7 @@ flowchart LR
 
 工作流标识 `SDXL Settings Pipe (JPS)`　·　菜单 `JPS Nodes/Pipes`
 
-```mermaid
-flowchart LR
-    N["SDXL Settings Pipe (JPS)"]
-    A["sdxl_settings · BASIC_PIPE"] -->|必填| N
-    N -->|输出| Z["image_res · INT<br/>width · INT<br/>height · INT<br/>res_factor · INT<br/>另有 7 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Settings Pipe (JPS) · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +123,7 @@ flowchart LR
 
 工作流标识 `Crop Image Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["Crop Image Settings (JPS)"]
-    A["source_crop_pos · COMBO<br/>source_crop_offset · INT<br/>support_crop_pos · COMBO<br/>support_crop_offset · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["cropimage_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Crop Image Settings (JPS) · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +140,7 @@ flowchart LR
 
 工作流标识 `CtrlNet CannyEdge Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["CtrlNet CannyEdge Settings (JPS)"]
-    A["cannyedge_from · COMBO<br/>cannyedge_strength · FLOAT<br/>cannyedge_start · FLOAT<br/>cannyedge_end · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["cannyedge_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet CannyEdge Settings (JPS) · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +158,7 @@ flowchart LR
 
 工作流标识 `CtrlNet MiDaS Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["CtrlNet MiDaS Settings (JPS)"]
-    A["midas_from · COMBO<br/>midas_strength · FLOAT<br/>midas_start · FLOAT<br/>midas_end · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["midas_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet MiDaS Settings (JPS) · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +176,7 @@ flowchart LR
 
 工作流标识 `CtrlNet OpenPose Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["CtrlNet OpenPose Settings (JPS)"]
-    A["openpose_from · COMBO<br/>openpose_strength · FLOAT<br/>openpose_start · FLOAT<br/>openpose_end · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["openpose_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet OpenPose Settings (JPS) · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,15 +195,7 @@ flowchart LR
 
 工作流标识 `CtrlNet ZoeDepth Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["CtrlNet ZoeDepth Settings (JPS)"]
-    A["zoe_from · COMBO<br/>zoe_strength · FLOAT<br/>zoe_start · FLOAT<br/>zoe_end · FLOAT"] -->|必填| N
-    N -->|输出| Z["zoedepth_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CtrlNet ZoeDepth Settings (JPS) · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -283,15 +211,7 @@ flowchart LR
 
 工作流标识 `Generation TXT IMG Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["Generation TXT IMG Settings (JPS)"]
-    A["mode · COMBO<br/>img_percentage · INT"] -->|必填| N
-    N -->|输出| Z["gen_mode · INT<br/>img_strength · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Generation TXT IMG Settings (JPS) · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

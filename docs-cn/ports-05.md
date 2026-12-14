@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Image Prepare Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["Image Prepare Settings (JPS)"]
-    A["offset_width · INT<br/>offset_height · INT<br/>crop_left · INT<br/>crop_right · INT<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["imageprepare_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Prepare Settings (JPS) · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,15 +45,7 @@ flowchart LR
 
 工作流标识 `ImageToImage Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["ImageToImage Settings (JPS)"]
-    A["img2img_strength · INT<br/>inpaint_strength · INT<br/>inpaint_grow_mask · INT<br/>unsampler_strength · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["img2img_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ImageToImage Settings (JPS) · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,15 +64,7 @@ flowchart LR
 
 工作流标识 `InstantID Mask Prepare Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["InstantID Mask Prepare Settings (JPS)"]
-    A["mask_type · COMBO<br/>resize_to · COMBO<br/>resize_type · COMBO<br/>offset_width · INT<br/>另有 11 项"] -->|必填| N
-    N -->|输出| Z["imageprepare_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![InstantID Mask Prepare Settings (JPS) · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +91,7 @@ flowchart LR
 
 工作流标识 `InstantID Pose Prepare Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["InstantID Pose Prepare Settings (JPS)"]
-    A["resize_to · COMBO<br/>offset_width · INT<br/>offset_height · INT<br/>crop_left · INT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["imageprepare_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![InstantID Pose Prepare Settings (JPS) · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +117,7 @@ flowchart LR
 
 工作流标识 `InstantID Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["InstantID Settings (JPS)"]
-    A["ip_weight · FLOAT<br/>cn_strength · FLOAT<br/>noise · FLOAT<br/>start · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["instantid_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![InstantID Settings (JPS) · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +134,7 @@ flowchart LR
 
 工作流标识 `InstantID Source Prepare Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["InstantID Source Prepare Settings (JPS)"]
-    A["resize_to · COMBO<br/>offset_width · INT<br/>offset_height · INT<br/>crop_left · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["imageprepare_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![InstantID Source Prepare Settings (JPS) · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +156,7 @@ flowchart LR
 
 工作流标识 `IP Adapter Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["IP Adapter Settings (JPS)"]
-    A["ipa_weight · FLOAT<br/>ipa_wtype · COMBO<br/>ipa_noise · FLOAT<br/>ipa_start · FLOAT<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["ip_adapter_single_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IP Adapter Settings (JPS) · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +181,7 @@ flowchart LR
 
 工作流标识 `IP Adapter Tiled Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["IP Adapter Tiled Settings (JPS)"]
-    A["ipa_model · COMBO<br/>ipa_wtype · COMBO<br/>ipa_weight · FLOAT<br/>ipa_noise · FLOAT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["ip_adapter_tiled_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IP Adapter Tiled Settings (JPS) · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,15 +207,7 @@ flowchart LR
 
 工作流标识 `Revision Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["Revision Settings (JPS)"]
-    A["rev1_strength · FLOAT<br/>rev2_strength · FLOAT<br/>rev1_noiseaug · FLOAT<br/>rev2_noiseaug · FLOAT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["revision_settings · BASIC_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Revision Settings (JPS) · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -301,15 +229,7 @@ flowchart LR
 
 工作流标识 `Sampler Scheduler Settings (JPS)`　·　菜单 `JPS Nodes/Settings`
 
-```mermaid
-flowchart LR
-    N["Sampler Scheduler Settings (JPS)"]
-    A["sampler_name · COMBO<br/>scheduler · COMBO"] -->|必填| N
-    N -->|输出| Z["sampler_name · COMBO<br/>scheduler · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sampler Scheduler Settings (JPS) · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

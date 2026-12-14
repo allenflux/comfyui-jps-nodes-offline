@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `IPA Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["IPA Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["ipa_1 · IPADAPTER<br/>ipa_2 · IPADAPTER<br/>ipa_3 · IPADAPTER<br/>ipa_4 · IPADAPTER<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["IPA_out · IPADAPTER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPA Switch (JPS) · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +39,7 @@ flowchart LR
 
 工作流标识 `Latent Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Latent Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["latent_1 · LATENT<br/>latent_2 · LATENT<br/>latent_3 · LATENT<br/>latent_4 · LATENT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["latent_out · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Switch (JPS) · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -77,17 +57,7 @@ flowchart LR
 
 工作流标识 `Mask Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Mask Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["mask_1 · MASK<br/>mask_2 · MASK<br/>mask_3 · MASK<br/>mask_4 · MASK<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["mask_out · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Switch (JPS) · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,17 +75,7 @@ flowchart LR
 
 工作流标识 `Model Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["Model Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["model_1 · MODEL<br/>model_2 · MODEL<br/>model_3 · MODEL<br/>model_4 · MODEL<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["model_out · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Switch (JPS) · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,17 +93,7 @@ flowchart LR
 
 工作流标识 `VAE Switch (JPS)`　·　菜单 `JPS Nodes/Switches`
 
-```mermaid
-flowchart LR
-    N["VAE Switch (JPS)"]
-    A["select · INT"] -->|必填| N
-    B["vae_1 · VAE<br/>vae_2 · VAE<br/>vae_3 · VAE<br/>vae_4 · VAE<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["vae_out · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAE Switch (JPS) · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +111,7 @@ flowchart LR
 
 工作流标识 `Get Date Time String (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["Get Date Time String (JPS)"]
-    A["style · COMBO"] -->|必填| N
-    N -->|输出| Z["time_format · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Date Time String (JPS) · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +124,7 @@ flowchart LR
 
 工作流标识 `SDXL Prompt Handling (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["SDXL Prompt Handling (JPS)"]
-    A["handling · COMBO<br/>pos_g · STRING<br/>pos_l · STRING"] -->|必填| N
-    N -->|输出| Z["pos_g · STRING<br/>pos_l · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Prompt Handling (JPS) · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +140,7 @@ flowchart LR
 
 工作流标识 `SDXL Prompt Handling Plus (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["SDXL Prompt Handling Plus (JPS)"]
-    A["handling · COMBO<br/>pos_g · STRING<br/>pos_l · STRING"] -->|必填| N
-    N -->|输出| Z["pos_g · STRING<br/>pos_l · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Prompt Handling Plus (JPS) · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,17 +156,7 @@ flowchart LR
 
 工作流标识 `Text Concatenate (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["Text Concatenate (JPS)"]
-    A["delimiter · COMBO"] -->|必填| N
-    B["text1 · STRING<br/>text2 · STRING<br/>text3 · STRING<br/>text4 · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Concatenate (JPS) · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -258,15 +174,7 @@ flowchart LR
 
 工作流标识 `Text Prompt (JPS)`　·　菜单 `JPS Nodes/Text`
 
-```mermaid
-flowchart LR
-    N["Text Prompt (JPS)"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Prompt (JPS) · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

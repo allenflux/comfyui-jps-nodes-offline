@@ -1,4 +1,4 @@
-# ComfyUI\_JPS-Nodes · 接线图册
+# JPS Nodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CLIPTextEncode SDXL Plus (JPS)`　·　菜单 `JPS Nodes/Conditioning`
 
-```mermaid
-flowchart LR
-    N["CLIPTextEncode SDXL Plus (JPS)"]
-    A["width · INT<br/>height · INT<br/>res_factor · INT<br/>text_pos · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["cond_pos · CONDITIONING<br/>cond_neg · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CLIPTextEncode SDXL Plus (JPS) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `Lora Loader (JPS)`　·　菜单 `JPS Nodes/IO`
 
-```mermaid
-flowchart LR
-    N["Lora Loader (JPS)"]
-    A["model · MODEL<br/>clip · CLIP<br/>switch · COMBO<br/>lora_name · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora Loader (JPS) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `Save Images Plus (JPS)`　·　菜单 `JPS Nodes/IO`
 
-```mermaid
-flowchart LR
-    N["Save Images Plus (JPS)"]
-    A["images · IMAGE<br/>filename_prefix · STRING"] -->|必填| N
-    N -->|输出| Z["dummy_out · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Save Images Plus (JPS) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +75,7 @@ flowchart LR
 
 工作流标识 `Crop Image Square (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Crop Image Square (JPS)"]
-    A["image · IMAGE<br/>crop_position · COMBO<br/>offset_x · INT<br/>offset_y · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Crop Image Square (JPS) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +95,7 @@ flowchart LR
 
 工作流标识 `Crop Image TargetSize (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Crop Image TargetSize (JPS)"]
-    A["image · IMAGE<br/>target_w · INT<br/>target_h · INT<br/>crop_position · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Crop Image TargetSize (JPS) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +114,7 @@ flowchart LR
 
 工作流标识 `Get Image Size (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Get Image Size (JPS)"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Image Size (JPS) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,15 +128,7 @@ flowchart LR
 
 工作流标识 `Prepare Image (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Prepare Image (JPS)"]
-    A["image · IMAGE<br/>target_w · INT<br/>target_h · INT<br/>crop_w_percent · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prepare Image (JPS) · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +149,7 @@ flowchart LR
 
 工作流标识 `Prepare Image Plus (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Prepare Image Plus (JPS)"]
-    A["image · IMAGE<br/>target_w · INT<br/>target_h · INT<br/>offset_w · INT<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prepare Image Plus (JPS) · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -242,15 +178,7 @@ flowchart LR
 
 工作流标识 `Prepare Image Tiled IPA (JPS)`　·　菜单 `JPS Nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Prepare Image Tiled IPA (JPS)"]
-    A["image · IMAGE<br/>target_w · INT<br/>target_h · INT<br/>zoom · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prepare Image Tiled IPA (JPS) · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -272,15 +200,7 @@ flowchart LR
 
 工作流标识 `Largest Int (JPS)`　·　菜单 `JPS Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Largest Int (JPS)"]
-    A["int_a · INT<br/>int_b · INT"] -->|必填| N
-    N -->|输出| Z["larger_int · INT<br/>smaller_int · INT<br/>is_a_larger · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Largest Int (JPS) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
